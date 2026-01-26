@@ -17,6 +17,7 @@ from vnpy_ctp import CtpGateway
 # from vnpy_da import DaGateway
 # from vnpy_rohon import RohonGateway
 # from vnpy_tts import TtsGateway
+# from vnpy_miniqmt import MiniqmtGateway  # miniQMT A股交易接口
 
 # from vnpy_paperaccount import PaperAccountApp
 from vnpy_ctastrategy import CtaStrategyApp
@@ -59,6 +60,7 @@ def main():
     # main_engine.add_gateway(DaGateway)
     # main_engine.add_gateway(RohonGateway)
     # main_engine.add_gateway(TtsGateway)
+    # main_engine.add_gateway(MiniqmtGateway)  # miniQMT A股交易接口
 
     # main_engine.add_app(PaperAccountApp)
     main_engine.add_app(CtaStrategyApp)

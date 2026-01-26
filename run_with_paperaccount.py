@@ -3,8 +3,9 @@ from vnpy.event import EventEngine
 from vnpy.trader.engine import MainEngine
 from vnpy.trader.ui import MainWindow, create_qapp
 
-# 使用仿真账户接口替代CTP接口
-from vnpy_paperaccount import PaperAccountGateway
+# 交易接口
+from vnpy_paperaccount import PaperAccountGateway  # 仿真账户接口
+from vnpy_miniqmt import MiniqmtGateway  # miniQMT A股交易接口
 
 from vnpy_ctastrategy import CtaStrategyApp
 from vnpy_ctabacktester import CtaBacktesterApp
@@ -19,8 +20,9 @@ def main():
 
     main_engine = MainEngine(event_engine)
 
-    # 添加仿真账户网关
+    # 添加交易接口
     main_engine.add_gateway(PaperAccountGateway)
+    main_engine.add_gateway(MiniqmtGateway)
 
     # 添加应用
     main_engine.add_app(CtaStrategyApp)

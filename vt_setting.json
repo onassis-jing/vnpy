@@ -1,0 +1,13 @@
+{
+  "datafeed.name": "tushare",
+  "datafeed.username": "84b2c854ce4069985581ea2beffa2994bb22899ce2ff51ed51e730f4",
+  "datafeed.password": "",
+  
+  "database.timezone": "Asia/Shanghai",
+  "database.name": "sqlite",
+  "database.database": "database.db",
+  "database.host": "",
+  "database.port": 0,
+  "database.user": "",
+  "database.password": ""
+}

@@ -24,9 +24,27 @@ SETTINGS: dict = {
     "email.sender": "",
     "email.receiver": "",
 
-    "datafeed.name": "rqdata",
-    "datafeed.username": "13683500704",
-    "datafeed.password": "cf414f9850b2dd3fa70f1ac8aafbe0a6f5d9031c",
+    "datafeed.name": "tushare",
+    "datafeed.username": "b2c36a1bb76380b091245b8701bdedd4e63b63d8afafd8718de4a4ac",
+    "datafeed.password": "",
+
+    # {
+    # "datafeed.name": "rqdata",
+    # "datafeed.username": "你的米筐账号",
+    # "datafeed.password": "你的米筐密码"
+    # }
+    # {
+    #     "datafeed.name": "xt",
+    #     "datafeed.username": "你的米筐账号",
+    #     "datafeed.password": "你的米筐密码"
+    # }
+    # {
+    # "datafeed.name": "tushare",
+    # "datafeed.username": "这里填你在第一步复制的Token",
+    # "datafeed.password": ""
+    # }
+    #
+
 
     "database.timezone": get_localzone_name(),
     "database.name": "sqlite",

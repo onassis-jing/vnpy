@@ -3,7 +3,8 @@ from vnpy.event import EventEngine
 from vnpy.trader.engine import MainEngine
 from vnpy.trader.ui import MainWindow, create_qapp
 
-# 不导入任何特定的交易接口网关
+# 交易接口
+from vnpy_miniqmt import MiniqmtGateway  # miniQMT A股交易接口
 
 from vnpy_ctastrategy import CtaStrategyApp
 from vnpy_ctabacktester import CtaBacktesterApp
@@ -19,7 +20,8 @@ def main():
 
     main_engine = MainEngine(event_engine)
 
-    # 不添加任何网关，仅启动基础引擎和应用
+    # 添加 miniQMT 交易接口
+    main_engine.add_gateway(MiniqmtGateway)
     
     # 添加应用
     main_engine.add_app(CtaStrategyApp)
